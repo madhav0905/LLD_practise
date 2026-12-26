@@ -1,0 +1,1 @@
+package com.musicplayer.repository;import java.util.*;import com.musicplayer.model.PlaybackQueue;public interface PlaybackQueueRepository { void save(PlaybackQueue queue); Optional<PlaybackQueue> findByUserId(Long userId); void deleteByUserId(Long userId); }

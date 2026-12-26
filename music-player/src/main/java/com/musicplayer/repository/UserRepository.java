@@ -1,0 +1,1 @@
+package com.musicplayer.repository;import java.util.*;import com.musicplayer.model.User;public interface UserRepository { void save(User user); Optional<User> findById(Long id); void deleteById(Long id); }

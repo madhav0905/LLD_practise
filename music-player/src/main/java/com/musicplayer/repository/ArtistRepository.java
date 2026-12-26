@@ -1,0 +1,1 @@
+package com.musicplayer.repository;import java.util.*;import com.musicplayer.model.Artist;public interface ArtistRepository { void save(Artist artist); Optional<Artist> findById(Long id); List<Artist> findByName(String name); List<Artist> findAll(); }
