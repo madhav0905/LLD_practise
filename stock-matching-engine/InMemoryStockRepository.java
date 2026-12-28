@@ -1,0 +1,1 @@
+package com.example.matching;import java.util.*;import java.util.concurrent.ConcurrentHashMap;public class InMemoryStockRepository implements StockRepository{private final Map<String,Stock> data=new ConcurrentHashMap<>();public Optional<Stock> findBySymbol(String s){return Optional.ofNullable(data.get(s));}public void save(Stock s){data.put(s.symbol(),s);}}
